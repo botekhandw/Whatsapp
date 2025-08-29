@@ -1,0 +1,68 @@
+ʟʟʟʟ👇
+
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Protect 🛡️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0a192f;
+      color: #e0e0e0;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #00ff99;
+    }
+    .card {
+      background: #112240;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,255,150,0.4);
+      max-width: 500px;
+      margin: auto;
+    }
+    button {
+      background: #00ff99;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    button:hover {
+      background: #00cc77;
+    }
+    #status {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+  <h1>WhatsApp Protect 🛡️</h1>
+  <div class="card">
+    <p>මෙම වෙබ් එකෙන් ඔබගේ WhatsApp එකට ආරක්ෂා (Shield) System එකක් simulate කරන්න.</p>
+    <button onclick="turnOn()">🟢 Shield ON</button>
+    <button onclick="turnOff()">🔴 Shield OFF</button>
+    <p id="status">Status: ❌ OFF</p>
+  </div>
+
+  <script>
+    function turnOn() {
+      document.getElementById("status").innerText = "Status: ✅ ON";
+    }
+    function turnOff() {
+      document.getElementById("status").innerText = "Status: ❌ OFF";
+    }
+  </script>
+</body>
+</html>
+
+
+---
